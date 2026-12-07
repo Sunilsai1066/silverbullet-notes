@@ -124,3 +124,7 @@ Leetcode Alternative
 
 https://nextleet.com/
 
+Learn Quant
+
+https://hft.md/
+
