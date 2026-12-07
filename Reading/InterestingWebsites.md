@@ -138,6 +138,8 @@ https://uncensored-ai-phone.pages.dev/
 
 https://uncensored-ai-free.pages.dev/
 
+https://numes.ai/
+
 Internet Search AI Agent
 
 https://github.com/Panniantong/Agent-Reach
