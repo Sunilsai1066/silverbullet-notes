@@ -138,3 +138,12 @@ https://uncensored-ai-phone.pages.dev/
 
 https://uncensored-ai-free.pages.dev/
 
+Internet Search AI Agent
+
+https://github.com/Panniantong/Agent-Reach
+
+System Design Visual Learning
+
+https://designed-to-scale.vercel.app/
+
+
