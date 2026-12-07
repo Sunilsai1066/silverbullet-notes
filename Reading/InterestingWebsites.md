@@ -128,3 +128,13 @@ Learn Quant
 
 https://hft.md/
 
+Free Dev Tools List
+
+https://free-for.dev/#/
+
+Uncensored AIs
+
+https://uncensored-ai-phone.pages.dev/
+
+https://uncensored-ai-free.pages.dev/
+
