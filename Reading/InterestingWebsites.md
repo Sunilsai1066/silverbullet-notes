@@ -116,3 +116,7 @@ OSS Airtag
 
 https://codeberg.org/Misom/FindMyWeb
 
+Startup Directory
+
+https://mindcase.co/library/startup-directories
+
